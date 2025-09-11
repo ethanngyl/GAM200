@@ -22,5 +22,36 @@
     <Filter Include="BaseEngine\Composition">
       <UniqueIdentifier>{02475382-ec1f-4f66-bca8-69445bb20b91}</UniqueIdentifier>
     </Filter>
+    <Filter Include="BaseEngine\Engine">
+      <UniqueIdentifier>{aa944ddd-15c7-496e-a6cf-ae9b568744d7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="BaseEngine\serialization">
+      <UniqueIdentifier>{b4fcc8d6-7e46-4f13-afbf-519502bd41a4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source">
+      <UniqueIdentifier>{14cb349d-3429-4a22-a859-4b5135aa1d4f}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Source.cpp">
+      <Filter>BaseEngine\Composition</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="source.h">
+      <Filter>BaseEngine\Composition</Filter>
+    </ClInclude>
+    <ClInclude Include="component.h">
+      <Filter>BaseEngine\Composition</Filter>
+    </ClInclude>
+    <ClInclude Include="ComponentTypeIds.h">
+      <Filter>BaseEngine\Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="Serialization.h">
+      <Filter>BaseEngine\serialization</Filter>
+    </ClInclude>
+    <ClInclude Include="message.h">
+      <Filter>Source</Filter>
+    </ClInclude>
   </ItemGroup>
 </Project>
