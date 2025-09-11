@@ -1,3 +1,6 @@
+//This file is used to test the logging and assertion system.
+
+
 #include "Log.h"
 #include "Assert.h"
 

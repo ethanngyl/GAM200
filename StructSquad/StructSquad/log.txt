@@ -1,4 +1,4 @@
-[10:54:47.748][INFO][Test][T4757217670019430439] Hello Debug Logger!
-[10:54:47.749][WARN][Test][T4757217670019430439] This is a warning message
-[10:54:47.749][ERROR][Test][T4757217670019430439] This is an error message
-[10:54:47.749][FATAL][Assert][T4757217670019430439] value == 0 | Message: Intentional failure | At C:\Users\gyqpe\OneDrive\Documents\GitHub\GAM200\StructSquad\StructSquad\main.cpp:15
+[11:23:25.070][INFO][Test][T8376364524378779534] Hello Debug Logger!
+[11:23:25.070][WARN][Test][T8376364524378779534] This is a warning message
+[11:23:25.070][ERROR][Test][T8376364524378779534] This is an error message
+[11:23:25.071][FATAL][Assert][T8376364524378779534] value == 0 | Message: Intentional failure | At C:\Users\gyqpe\OneDrive\Documents\GitHub\GAM200\StructSquad\StructSquad\main.cpp:18
