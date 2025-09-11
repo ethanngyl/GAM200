@@ -16,5 +16,11 @@
       <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
       <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
     </Filter>
+    <Filter Include="Precompiled">
+      <UniqueIdentifier>{437831f2-dd7e-41ca-93b5-e892ed628172}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="BaseEngine\Composition">
+      <UniqueIdentifier>{02475382-ec1f-4f66-bca8-69445bb20b91}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
 </Project>
