@@ -22,5 +22,27 @@
     <Filter Include="BaseEngine\Composition">
       <UniqueIdentifier>{02475382-ec1f-4f66-bca8-69445bb20b91}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Systems\Debug">
+      <UniqueIdentifier>{14a4abc2-c9cf-4274-a375-9fdb18cc1837}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Log.h">
+      <Filter>Systems\Debug</Filter>
+    </ClInclude>
+    <ClInclude Include="Assert.h">
+      <Filter>Systems\Debug</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Log.cpp">
+      <Filter>Systems\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="Assert.cpp">
+      <Filter>Systems\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="main.cpp">
+      <Filter>Main</Filter>
+    </ClCompile>
   </ItemGroup>
 </Project>
